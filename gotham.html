@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sarvesh Bane’s case study for the Gotham 25th Anniversary campaign and the launch of Gotham Variable.">
+<title>Gotham 25th Anniversary — Sarvesh Bane</title>
+<style>
+@font-face{font-family:"Big Shoulders";src:url("./vendor/big-shoulders-var.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--paper:#fff9ef;--ink:#211714;--accent:#ff5a36;--line:#392c2560;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #2354b7;outline-offset:4px}
+.skip{position:absolute;top:.75rem;left:1rem;background:white;padding:.65rem 1rem;transform:translateY(-180%);z-index:2}
+.skip:focus{transform:none}
+.wrap{width:min(90%,84rem);margin-inline:auto}
+.masthead{background:var(--accent);border-block-end:1px solid var(--line)}
+.masthead .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.75rem;font-weight:650}
+.hero{background:var(--accent);padding:clamp(2.5rem,7vw,6.25rem) 0 clamp(2.75rem,6vw,5rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1fr);gap:clamp(1.6rem,5vw,5.5rem);align-items:center}
+.kicker{font-size:.76rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase;margin:0 0 1rem}
+h1,h2,p{margin:0}
+h1,h2{font-family:var(--display);font-weight:850;text-transform:uppercase;letter-spacing:-.025em;line-height:.95}
+h1{font-size:clamp(3.15rem,8.4vw,9rem)}
+.hero .lead{max-width:34ch;margin-top:1.35rem;font-size:clamp(1.05rem,1.6vw,1.32rem)}
+.hero img{display:block;width:100%;height:auto}
+.project{padding:clamp(2.5rem,6vw,5rem) 0;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;border-bottom:1px solid var(--line)}
+.project h2,.deck h2{font-size:clamp(2.25rem,4.8vw,5rem)}
+.project p{max-width:52ch;margin-top:.8rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.75rem 1.35rem;align-content:start;margin:0}
+dt{font-weight:750}
+dd{margin:0}
+.deck{padding:clamp(2.5rem,6vw,5rem) 0}
+.deck-head{display:flex;align-items:end;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.controls{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+[hidden]{display:none!important}
+button,select{font:inherit;min-height:44px;border:1px solid var(--ink);border-radius:0;color:var(--ink);background:transparent}
+button{padding:.4rem .75rem;cursor:pointer;font-weight:650}
+button:hover:not(:disabled){background:var(--ink);color:var(--paper)}
+button:disabled{opacity:.45;cursor:default}
+select{max-width:100%;padding:.4rem 1.5rem .4rem .6rem}
+figure{margin:0 0 1rem}
+figure img{display:block;width:100%;height:auto;background:#f5a700}
+.deck-note{margin-top:.7rem;color:#51433d;min-height:1.55em}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem}
+@media(max-width:720px){
+ .hero .wrap,.project{grid-template-columns:1fr}
+ .hero .lead{margin-top:1rem}
+ .project{gap:1.6rem}
+}
+@media(max-width:375px){.masthead .wrap{font-size:.9rem}.controls{width:100%}.controls select{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to case study</a>
+<header class="masthead">
+  <div class="wrap"><a href="./">Sarvesh Bane</a><a href="#campaign-deck">Campaign deck ↓</a></div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Monotype · Launch campaign</p>
+        <h1 id="title">Gotham 25th Anniversary</h1>
+        <p class="lead">Four campaign images took the Gotham Variable launch onto the streets of New York.</p>
+      </div>
+      <img src="./cs/gotham/10.webp" width="1600" height="900" alt="A wall of vivid Times Square billboards announcing 25 years of Gotham and 120 variable styles" fetchpriority="high">
+    </div>
+  </section>
+  <section class="project wrap" aria-labelledby="project-title">
+    <div>
+      <h2 id="project-title">Back to New York</h2>
+      <p>The campaign brought Gotham back to the city that inspired it. A Times Square billboard, a poster wall, wearable typography, and directional street signs gave the typeface four recognisable New York settings.</p>
+    </div>
+    <dl>
+      <dt>Role</dt><dd>Senior Designer</dd>
+      <dt>Launch</dt><dd>Gotham Variable, 120 styles</dd>
+      <dt>Coverage</dt><dd>Creative Bloq, STIR, PRINT, Dieline</dd>
+    </dl>
+  </section>
+  <section class="deck wrap" id="campaign-deck" aria-labelledby="deck-title">
+    <div class="deck-head">
+      <h2 id="deck-title">Campaign deck</h2>
+      <div class="controls" hidden>
+        <button type="button" data-prev aria-label="Previous slide">← Previous</button>
+        <button type="button" data-next aria-label="Next slide">Next →</button>
+        <select aria-label="Jump to a campaign slide">
+        <option data-label="Gotham 25th Anniversary cover">01 · Gotham 25th Anniversary cover</option>
+        <option data-label="Campaign brief">02 · Campaign brief</option>
+        <option data-label="The idea">03 · The idea</option>
+        <option data-label="Campaign moodboard">04 · Campaign moodboard</option>
+        <option data-label="Times Square billboard">05 · Times Square billboard</option>
+        <option data-label="Poster wall">06 · Poster wall</option>
+        <option data-label="Wearable typography">07 · Wearable typography</option>
+        <option data-label="Directional street signs">08 · Directional street signs</option>
+        <option data-label="Campaign statement">09 · Campaign statement</option>
+        <option data-label="Billboard, full frame">10 · Billboard, full frame</option>
+        <option data-label="Posters, full frame">11 · Posters, full frame</option>
+        <option data-label="T-shirt, full frame">12 · T-shirt, full frame</option>
+        <option data-label="Street signs, full frame">13 · Street signs, full frame</option>
+        <option data-label="Campaign press coverage">14 · Campaign press coverage</option>
+        </select>
+      </div>
+    </div>
+    <div id="slides">
+      <figure><img src="./cs/gotham/01.webp" width="1600" height="900" alt="Gotham 25th anniversary cover with orange type and Times Square campaign billboards" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/02.webp" width="1600" height="900" alt="Campaign brief outlining the Gotham Variable launch beside a collage of New York campaign images" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/03.webp" width="1600" height="900" alt="Taking Gotham back to the New York streets that inspired it" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/04.webp" width="1600" height="900" alt="Campaign moodboard with street signs, city typography and colourful type specimens" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/05.webp" width="1600" height="900" alt="A Times Square billboard surrounded by Gotham Variable specimens" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/06.webp" width="1600" height="900" alt="A wall of posters with oversized letter Gs in orange, yellow and blue" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/07.webp" width="1600" height="900" alt="A person wearing a light blue T-shirt set in Gotham" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/08.webp" width="1600" height="900" alt="Green Gotham Variable directional signs against New York buildings" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/09.webp" width="1600" height="900" alt="Campaign statement celebrating a cultural artefact through the heartbeat of New York City" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/10.webp" width="1600" height="900" alt="Times Square billboard announcing 25 years of Gotham and 120 variable styles" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/11.webp" width="1600" height="900" alt="A wall of multicoloured posters set in Gotham" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/12.webp" width="1600" height="900" alt="A person wearing a shirt that reads Love New York City" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/13.webp" width="1600" height="900" alt="Green street signs advertising Gotham Variable and 54 new styles" loading="lazy" decoding="async"></figure>
+      <figure><img src="./cs/gotham/14.webp" width="1600" height="900" alt="Press coverage including Creative Bloq, STIR, PRINT and Dieline" loading="lazy" decoding="async"></figure>
+    </div>
+    <p class="deck-note" role="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer><div class="wrap"><a href="./">Back to portfolio ↗</a></div></footer>
+<script>
+const deck = document.querySelector('.deck');
+const slides = [...deck.querySelectorAll('figure')];
+const controls = deck.querySelector('.controls');
+const previous = controls.querySelector('[data-prev]');
+const next = controls.querySelector('[data-next]');
+const selection = controls.querySelector('select');
+const status = deck.querySelector('.deck-note');
+let current = 0;
+function showSlide(index) {
+  if (index < 0 || index >= slides.length) return;
+  current = index;
+  slides.forEach((slide, position) => { slide.hidden = position !== current; });
+  previous.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+  selection.selectedIndex = current;
+  status.textContent = 'Slide ' + (current + 1) + ' of ' + slides.length + ' · ' + selection.options[current].dataset.label;
+}
+previous.addEventListener('click', () => showSlide(current - 1));
+next.addEventListener('click', () => showSlide(current + 1));
+selection.addEventListener('change', () => showSlide(selection.selectedIndex));
+controls.addEventListener('keydown', event => {
+  if (event.target === selection || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  showSlide(current + (event.key === 'ArrowLeft' ? -1 : 1));
+  if (document.activeElement === previous && previous.disabled) next.focus();
+  if (document.activeElement === next && next.disabled) previous.focus();
+});
+showSlide(0);
+controls.hidden = false;
+</script>
+</body>
+</html>
